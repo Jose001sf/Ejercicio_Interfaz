@@ -52,7 +52,7 @@
      </rect>
     </property>
     <property name="text">
-     <string>Cooperativa Siuu Cuenca - Guayaquil</string>
+     <string>Cooperativa Cuenca - Guayaquil</string>
     </property>
    </widget>
    <widget class="QLabel" name="lbl_subtitulo">
@@ -71,8 +71,8 @@
    <widget class="QLabel" name="lbl_codigo">
     <property name="geometry">
      <rect>
-      <x>28</x>
-      <y>96</y>
+      <x>30</x>
+      <y>100</y>
       <width>90</width>
       <height>24</height>
      </rect>
@@ -202,7 +202,7 @@
    <widget class="QTableWidget" name="tabla">
     <property name="geometry">
      <rect>
-      <x>20</x>
+      <x>10</x>
       <y>310</y>
       <width>788</width>
       <height>145</height>
