@@ -26,10 +26,19 @@ Devuelve una lista de tuplas (campo, mensaje) con los errores detectados; la vis
 resaltar las cajas en rojo (marcar_errores) y muestra el primer mensaje en la barra de estado.
 
 Capturas
+1. Guardar con todo vacío → todos los campos en rojo.
 ![Descripción 1](caso_04/capturas/captura1.jpeg)
+
+2.Celular «0812» → «debe tener 10 dígitos y empezar con 09».
 ![Descripción 2](caso_04/capturas/captura2.jpeg)
+
+3. Guardar dos estudiantes → aparecen en la tabla.
 ![Descripción 3](caso_04/capturas/captura3.jpeg)
+
+4. Repetir una cédula → aviso «Cédula repetida».
 ![Descripción 4](caso_04/capturas/captura4.jpeg)
+
+5. Eliminar uno, cerrar y abrir → ya no está.
 ![Descripción 5](caso_04/capturas/captura5.jpeg)
 ![Descripción 6](caso_04/capturas/captura6.jpeg)
 
