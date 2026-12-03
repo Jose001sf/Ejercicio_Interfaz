@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>820</width>
+    <height>740</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Cooperativa Cuenca - Guayaquil</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label_5">
+    <property name="geometry">
+     <rect>
+      <x>16</x>
+      <y>14</y>
+      <width>60</width>
+      <height>60</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>60</width>
+      <height>60</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>60</width>
+      <height>60</height>
+     </size>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>10</y>
+      <width>420</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Cooperativa Siuu Cuenca - Guayaquil</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="lbl_subtitulo">
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>40</y>
+      <width>420</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Registro de viajes, venta y anulacion de boletos</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="lbl_codigo">
+    <property name="geometry">
+     <rect>
+      <x>28</x>
+      <y>96</y>
+      <width>90</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Codigo:</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="txt_codigo">
+    <property name="geometry">
+     <rect>
+      <x>126</x>
+      <y>96</y>
+      <width>664</width>
+      <height>24</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="lbl_hora">
+    <property name="geometry">
+     <rect>
+      <x>28</x>
+      <y>128</y>
+      <width>90</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Hora:</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="txt_hora">
+    <property name="geometry">
+     <rect>
+      <x>126</x>
+      <y>128</y>
+      <width>664</width>
+      <height>24</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="lbl_precio">
+    <property name="geometry">
+     <rect>
+      <x>28</x>
+      <y>160</y>
+      <width>90</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Precio:</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="txt_precio">
+    <property name="geometry">
+     <rect>
+      <x>126</x>
+      <y>160</y>
+      <width>664</width>
+      <height>24</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="lbl_asientos">
+    <property name="geometry">
+     <rect>
+      <x>28</x>
+      <y>192</y>
+      <width>90</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Asientos:</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="txt_asientos">
+    <property name="geometry">
+     <rect>
+      <x>126</x>
+      <y>192</y>
+      <width>664</width>
+      <height>24</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_limpiar">
+    <property name="geometry">
+     <rect>
+      <x>510</x>
+      <y>240</y>
+      <width>86</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Limpiar</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_guardar">
+    <property name="geometry">
+     <rect>
+      <x>680</x>
+      <y>240</y>
+      <width>86</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Guardar</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="lbl_tabla">
+    <property name="geometry">
+     <rect>
+      <x>16</x>
+      <y>280</y>
+      <width>200</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Viajes registrados</string>
+    </property>
+   </widget>
+   <widget class="QTableWidget" name="tabla">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>310</y>
+      <width>788</width>
+      <height>145</height>
+     </rect>
+    </property>
+    <column>
+     <property name="text">
+      <string>Codigo</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Hora</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Precio</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Asientos</string>
+     </property>
+    </column>
+   </widget>
+   <widget class="QLabel" name="lbl_codigo_venta">
+    <property name="geometry">
+     <rect>
+      <x>16</x>
+      <y>464</y>
+      <width>52</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Viaje:</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="txt_codigo_venta">
+    <property name="geometry">
+     <rect>
+      <x>68</x>
+      <y>464</y>
+      <width>95</width>
+      <height>28</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="lbl_cantidad">
+    <property name="geometry">
+     <rect>
+      <x>174</x>
+      <y>464</y>
+      <width>66</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Cantidad:</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="txt_cantidad">
+    <property name="geometry">
+     <rect>
+      <x>242</x>
+      <y>464</y>
+      <width>75</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>90</width>
+      <height>16777215</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_vender">
+    <property name="geometry">
+     <rect>
+      <x>328</x>
+      <y>460</y>
+      <width>90</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Vender</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_anular">
+    <property name="geometry">
+     <rect>
+      <x>510</x>
+      <y>460</y>
+      <width>106</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Anular boleto</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_eliminar">
+    <property name="geometry">
+     <rect>
+      <x>670</x>
+      <y>460</y>
+      <width>114</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Eliminar viaje</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="lbl_boletos">
+    <property name="geometry">
+     <rect>
+      <x>16</x>
+      <y>502</y>
+      <width>120</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Boletos</string>
+    </property>
+   </widget>
+   <widget class="QTableWidget" name="tabla_boletos">
+    <property name="geometry">
+     <rect>
+      <x>16</x>
+      <y>530</y>
+      <width>788</width>
+      <height>175</height>
+     </rect>
+    </property>
+    <column>
+     <property name="text">
+      <string>Numero</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Viaje</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Cantidad</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Total</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Fecha</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Estado</string>
+     </property>
+    </column>
+   </widget>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
